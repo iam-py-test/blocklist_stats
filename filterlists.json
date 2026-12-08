@@ -68,7 +68,6 @@
     "uBlock filters - Link shorteners": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/ubo-link-shorteners.txt",
     "uBO Lite filters": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/ubol-filters.txt",
     "uBlock filters - Unbreak": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/unbreak.txt",
-    "1Hosts Mini": "https://o0.pages.dev/mini/domains.txt",
     "VXVault filterlist (unofficial)": "https://raw.githubusercontent.com/iam-py-test/vxvault_filter/main/ubolist_full.txt",
     "Online Malicious URL Blocklist (AdGuard)": "https://curbengh.github.io/malware-filter/urlhaus-filter-ag-online.txt",
     "AdGuard Russian (Firefox)": "https://filters.adtidy.org/extension/firefox/filters/1.txt",
@@ -223,5 +222,6 @@
     "Stevo's GenAI Blocklist": "https://raw.githubusercontent.com/Stevoisiak/Stevos-GenAI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
     "Stevo's GenAI Blocklist Extra": "https://raw.githubusercontent.com/Stevoisiak/Stevos-GenAI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt",
     "Reflect4.me Proxy Blocklist": "https://raw.githubusercontent.com/clsfo/reflect4-blocklist/refs/heads/main/reflect4_domains.txt",
-    "somafix DNS Blocklist": "https://raw.githubusercontent.com/somafix/dns-blocklist/refs/heads/main/blocklist.txt"
+    "somafix DNS Blocklist": "https://raw.githubusercontent.com/somafix/dns-blocklist/refs/heads/main/blocklist.txt",
+    "1Hosts (Lite)": "https://badmojr.github.io/1Hosts/Lite/hosts.txt"
 }
