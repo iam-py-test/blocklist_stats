@@ -90,7 +90,8 @@ The following filterlists are monitored:
   - uBlock filters - Link shorteners
   - uBO Lite filters
   - uBlock filters - Unbreak
-- 1Hosts Mini
+- 1Hosts Lite
+- 1Hosts Xtra
 - VXVault filterlist (unofficial)
 - Online Malicious URL Blocklist (AdGuard)
 - AdGuard lists
