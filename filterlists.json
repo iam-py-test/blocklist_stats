@@ -223,5 +223,6 @@
     "Stevo's GenAI Blocklist Extra": "https://raw.githubusercontent.com/Stevoisiak/Stevos-GenAI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt",
     "Reflect4.me Proxy Blocklist": "https://raw.githubusercontent.com/clsfo/reflect4-blocklist/refs/heads/main/reflect4_domains.txt",
     "somafix DNS Blocklist": "https://raw.githubusercontent.com/somafix/dns-blocklist/refs/heads/main/blocklist.txt",
-    "1Hosts (Lite)": "https://badmojr.github.io/1Hosts/Lite/hosts.txt"
+    "1Hosts (Lite)": "https://badmojr.github.io/1Hosts/Lite/hosts.txt",
+    "1Hosts (Xtra)": "https://github.com/badmojr/1Hosts/releases/download/latest/1hosts-Xtra_adblock.txt",
 }
