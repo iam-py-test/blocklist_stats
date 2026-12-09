@@ -225,4 +225,6 @@
     "somafix DNS Blocklist": "https://raw.githubusercontent.com/somafix/dns-blocklist/refs/heads/main/blocklist.txt",
     "1Hosts (Lite)": "https://badmojr.github.io/1Hosts/Lite/hosts.txt",
     "1Hosts (Xtra)": "https://github.com/badmojr/1Hosts/releases/download/latest/1hosts-Xtra_adblock.txt",
+    "Pay-to-be-featured publishers (adblock)": "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/adblock.txt",
+    "PacketTale Default Protection": "https://blocklist.packettale.com/protection.domains.txt"
 }
