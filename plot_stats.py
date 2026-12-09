@@ -1,6 +1,7 @@
 import numpy as np 
 import matplotlib.pyplot as plt
 import matplotlib.colors as allowedcolors
+from matplotlib.ticker import MaxNLocator
 import json
 import os
 import requests
@@ -156,6 +157,11 @@ for filter in stats:
     y = np.array(filter_items)
 
     filtername = filter.replace(" ","_").replace("'","").replace("+","_").replace(":", "").replace("*", "").replace("&", "_").replace("/","_")
+
+    # credit to https://stackoverflow.com/a/38096332
+    ax = plt.figure().gca()
+    ax.yaxis.set_major_locator(MaxNLocator(integer=True))
+    
     plt.title(f"Number of unique filters in {filter.replace('(clean version, domains only)','')}")
     plt.xlabel("Time")
     plt.ylabel("Filters")
